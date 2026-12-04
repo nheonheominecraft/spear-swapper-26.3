@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "spearhelper",
+	"version": "${version}",
+	"name": "SpearHelper",
+	"description": "The mod is helping u to use ur lunge spear simple! @s0ftpulse",
+	"authors": [
+		"s0ftpulse",
+		"shuraa"
+	],
+	"contact": {
+		"homepage": "https://github.com/shuraa-lox"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/spearhelper/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.s0ftpulse.client.SpearHelperClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "spearhelper.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
